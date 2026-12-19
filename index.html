@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidhireddi Monisha | Portfolio</title>
+  <meta name="description" content="Portfolio of Sidhireddi Monisha, Computer Science Engineering student interested in software development and web development.">
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #ffffff;
+      --text: #1d2a35;
+      --muted: #5d6b77;
+      --accent: #1f5d8b;
+      --border: #d9d3c5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141b22;
+        --surface: #1c2630;
+        --text: #eae6dc;
+        --muted: #9aa8b4;
+        --accent: #6db3e8;
+        --border: #2d3a46;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); }
+    .wrap { width: min(92vw, 960px); margin: 0 auto; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: .9rem 0; gap: 1rem; flex-wrap: wrap; }
+    .logo { font-weight: 700; font-size: 1.15rem; text-decoration: none; color: var(--text); }
+    nav ul { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+    nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; }
+    nav ul a:hover { color: var(--accent); }
+
+    section { padding: 4rem 0; }
+    h2 { font-size: 1.9rem; margin: 0 0 1.5rem; }
+    h2::after { content: ""; display: block; width: 48px; height: 3px; background: var(--accent); margin-top: .5rem; }
+
+    #home { padding: 6rem 0 4.5rem; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .05em; margin: 0; }
+    h1 { font-size: clamp(2.3rem, 8vw, 3.8rem); line-height: 1.1; margin: .4rem 0 1rem; }
+    .lead { max-width: 600px; color: var(--muted); font-size: 1.15rem; margin-bottom: 1.8rem; }
+    .btn {
+      display: inline-block; padding: .65rem 1.3rem; margin: 0 .6rem .6rem 0;
+      border: 2px solid var(--accent); text-decoration: none; font-weight: 700;
+      color: var(--accent);
+    }
+    .btn.primary { background: var(--accent); color: var(--bg); }
+    .btn:hover { opacity: .85; }
+    .btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    .stats { display: flex; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; }
+    .stats div { border-left: 3px solid var(--accent); padding-left: .8rem; }
+    .stats strong { display: block; font-size: 1.5rem; }
+    .stats span { color: var(--muted); font-size: .9rem; }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+    .card h3 { margin: 0 0 .3rem; font-size: 1.2rem; }
+    .meta { color: var(--muted); font-size: .95rem; margin: 0 0 .6rem; }
+    .card p { margin: 0 0 .6rem; }
+    .card ul { margin: .4rem 0 .6rem; padding-left: 1.2rem; }
+    .card li { margin-bottom: .3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.3rem; }
+    .stack { display: grid; gap: 1.2rem; }
+    .tags { font-size: .85rem; color: var(--accent); margin-bottom: .6rem; }
+    .links a { margin-right: 1rem; font-weight: 700; }
+
+    .skill-group { margin-bottom: 1.2rem; }
+    .skill-group h3 { margin: 0 0 .5rem; font-size: 1.05rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 0; }
+    .chips li { border: 1px solid var(--border); background: var(--surface); padding: .3rem .8rem; font-size: .95rem; }
+
+    .two { display: grid; grid-template-columns: 1fr; gap: 1.3rem; }
+    @media (min-width: 720px) { .two { grid-template-columns: 1fr 1fr; } }
+
+    #contact p { max-width: 540px; color: var(--muted); }
+    .socials { display: flex; gap: 1.4rem; flex-wrap: wrap; margin-top: 1.4rem; }
+
+    footer { border-top: 1px solid var(--border); padding: 1.8rem 0; text-align: center; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="logo" href="#home">Monisha</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="wrap">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Sidhireddi Monisha</h1>
+        <p class="lead">Computer Science Engineering student who enjoys building practical applications and solving problems with code.</p>
+        <a class="btn primary" href="#projects">View my projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <div class="stats">
+          <div><strong>9.15</strong><span>CGPA out of 10</span></div>
+          <div><strong>B.Tech CSE</strong><span>Graduating 2028</span></div>
+          <div><strong>5</strong><span>Projects built</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <div class="two">
+          <div>
+            <p>I'm a Computer Science Engineering student with a strong academic record and a foundation in programming and web development. I'm interested in software development, building practical applications and solving problems.</p>
+            <p>Alongside my technical skills, I bring communication, teamwork and leadership, built through roles such as Class Representative and School Vice-Captain.</p>
+            <p>Based in Visakhapatnam, Andhra Pradesh.</p>
+          </div>
+          <div class="card">
+            <h3>B.Tech, Computer Science and Engineering</h3>
+            <p class="meta">Vignan's Institute of Information Technology, Visakhapatnam</p>
+            <p>Expected graduation: 2028<br>CGPA: 9.15/10</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <div class="skill-group">
+          <h3>Programming languages</h3>
+          <ul class="chips"><li>Python</li><li>C</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web technologies</h3>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Database &amp; data tools</h3>
+          <ul class="chips"><li>SQL</li><li>Microsoft Excel</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Development tools</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Core computer science</h3>
+          <ul class="chips">
+            <li>Data Structures and Algorithms</li><li>DBMS</li><li>Operating Systems</li>
+            <li>Computer Networks</li><li>Object-Oriented Programming</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>EduTrack</h3>
+            <div class="tags">Student Management Platform</div>
+            <p>A student-focused platform that organizes academic and student-related information in one place, with a clear digital interface that makes records easier to access and manage.</p>
+            <div class="links"><a href="https://github.com/Monisha-33-git">GitHub</a></div>
+          </article>
+
+          <article class="card">
+            <h3>Placement Preparation Tracker</h3>
+            <div class="tags">Aptitude · Coding practice · Progress tracking</div>
+            <p>A tracker that organizes aptitude topics, coding practice and placement preparation activities. Progress categories help students see completed topics and spot areas that need more practice.</p>
+            <div class="links"><a href="https://github.com/Monisha-33-git">GitHub</a></div>
+          </article>
+
+          <article class="card">
+            <h3>Personal Portfolio Website</h3>
+            <div class="tags">HTML · CSS · JavaScript</div>
+            <p>This site: a responsive page with simple navigation that presents my profile, skills, projects and links to my professional and coding profiles.</p>
+            <div class="links"><a href="https://github.com/Monisha-33-git">GitHub</a></div>
+          </article>
+
+          <article class="card">
+            <h3>Tic-Tac-Toe Game</h3>
+            <div class="tags">HTML · CSS · JavaScript</div>
+            <p>An interactive two-player game with turn-based play and winning-condition checks.</p>
+            <div class="links">
+              <a href="https://github.com/Monisha-33-git/tic-tac-toe">Code</a>
+              <a href="https://monisha-33-git.github.io/tic-tac-toe/">Live demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Rock Paper Scissors Game</h3>
+            <div class="tags">HTML · CSS · JavaScript</div>
+            <p>An interactive game that accepts the player's choice, plays against the computer and evaluates the result of each round.</p>
+            <div class="links">
+              <a href="https://github.com/Monisha-33-git/rock-paper-scissors">Code</a>
+              <a href="https://monisha-33-git.github.io/rock-paper-scissors/">Live demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience &amp; achievements</h2>
+        <div class="stack">
+          <article class="card">
+            <h3>Artificial Intelligence Internship Program</h3>
+            <p class="meta">Unit Foundation</p>
+            <p>Took part in an internship focused on Artificial Intelligence and gained exposure to introductory AI concepts.</p>
+          </article>
+          <article class="card">
+            <h3>Graphic Designing Intern</h3>
+            <p class="meta">InAmigos Foundation</p>
+            <p>Completed a graphic designing internship with exposure to visual communication and creative content development.</p>
+          </article>
+        </div>
+
+        <div class="two" style="margin-top:1.2rem">
+          <article class="card">
+            <h3>Certifications &amp; development</h3>
+            <ul>
+              <li>Cisco Networking Academy: HTML, CSS, JavaScript, Python and C</li>
+              <li>Google Study Jams 2025</li>
+              <li>Participant, PMX (Product Management Expedition), UDGM 2026, organized by AIT Goa</li>
+              <li>Participated in hackathons and collaborative technical activities</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Leadership &amp; soft skills</h3>
+            <p><strong>Leadership:</strong> Class Representative; School Vice-Captain</p>
+            <p><strong>Soft skills:</strong> Communication, interpersonal skills, teamwork, leadership, problem-solving, time management, adaptability, coordination and organization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I'm open to internships, collaborations and learning opportunities. The best way to reach me is by email.</p>
+        <a class="btn primary" href="mailto:sidhireddimonisha@gmail.com">sidhireddimonisha@gmail.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/monisha-sidhireddi-b3bb61348">LinkedIn</a>
+          <a href="https://github.com/Monisha-33-git">GitHub</a>
+          <a href="https://leetcode.com/u/Monisha-03/">LeetCode</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Sidhireddi Monisha</div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
